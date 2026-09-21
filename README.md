@@ -1,3 +1,5 @@
+## Mono Repo Template
+
 ## Run Go service locally
 cd apps/api-core
 go run main.go
